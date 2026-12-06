@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forces on Bodies &amp; Addition of Forces — Chapter 4 — Physics Class 9</title>
+  <link rel="stylesheet" href="../../../../css/styles.css" />
+</head>
+<body class="phys">
+<nav class="navbar"><div class="navbar-inner">
+  <a href="../../../../index.html" class="nav-brand"><div class="brand-icon">📚</div>STB Learn</a>
+  <ul class="nav-links" id="navLinks"><li><a href="../../../../index.html">Home</a></li><li><a href="../index.html">Physics Class 9</a></li></ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</div></nav>
+
+<div class="topic-layout">
+  <aside class="topic-sidebar">
+    <a href="index.html" class="chapter-back-link">← Chapter 4 Overview</a>
+    <div class="topic-sidebar-card">
+      <div class="ts-header">Chapter 4 Topics</div>
+      <a href="topic1.html" class="topic-nav-link active"><span class="tnl-num">1</span>Forces on Bodies &amp; Addition</a>
+      <a href="topic2.html" class="topic-nav-link"><span class="tnl-num">2</span>Resolution of Forces</a>
+      <a href="topic3.html" class="topic-nav-link"><span class="tnl-num">3</span>Torque &amp; Principle of Moments</a>
+      <a href="topic4.html" class="topic-nav-link"><span class="tnl-num">4</span>Centre of Mass &amp; Couple</a>
+      <a href="topic5.html" class="topic-nav-link"><span class="tnl-num">5</span>Equilibrium &amp; Stability</a>
+      <a href="exercises.html" class="topic-nav-link"><span class="tnl-num">✏</span>Solved Exercises</a>
+    </div>
+  </aside>
+
+  <main class="topic-content">
+    <div class="topic-header">
+      <div class="topic-label">Chapter 4 · Topic 1</div>
+      <h1>Forces on Bodies &amp; Addition of Forces</h1>
+      <p class="topic-intro">Why does a mechanic use a long spanner to loosen a tight nut? Why does a tightrope walker carry a long beam? These questions are answered by the <strong>turning effect of forces</strong> — but first, we need to understand how forces combine.</p>
+    </div>
+
+    <!-- 4.1 Forces on bodies -->
+    <div class="topic-section">
+      <h2>4.1 Like and Unlike Parallel Forces</h2>
+      <p>Often more than one force acts on a body. When several people push a stalled car in the same direction, all those forces act along the <strong>same line</strong>.</p>
+
+      <div class="def-list">
+        <div class="def-item">
+          <div class="term">Like Parallel Forces</div>
+          <div class="meaning">Forces that act <strong>along the same direction</strong>. They can be added up to give a single resultant force.</div>
+        </div>
+        <div class="def-item">
+          <div class="term">Unlike Parallel Forces</div>
+          <div class="meaning">Forces that act <strong>along opposite directions</strong> (but parallel). Example: a ceiling fan's weight acting downward and the tension in its supporting rod acting upward.</div>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <div class="note-label">Key Idea</div>
+        <p>If a pair of unlike parallel forces act along the <strong>same line</strong>, they combine into a single resultant force (which may be zero if equal in magnitude). But if their lines of action are <strong>different</strong>, they cannot be combined into a single force — instead they form a <strong>couple</strong>, which produces rotation (covered in Topic 4).</p>
+      </div>
+
+      <p>Force is a <strong>vector</strong> quantity — it has both magnitude and direction. In diagrams, it is represented by a line segment with an arrowhead showing direction; the length of the line (to scale) shows magnitude. Since forces are vectors, ordinary arithmetic cannot be used to add them — we need proper vector addition methods.</p>
+
+      <ul>
+        <li><strong>Graphical Method</strong> — uses the head-to-tail rule (covered below)</li>
+        <li><strong>Analytical Method</strong> — uses trigonometry and components (Topic 2)</li>
+      </ul>
+    </div>
+
+    <!-- 4.2 Addition of forces -->
+    <div class="topic-section">
+      <h2>4.2 Addition of Forces — The Head-to-Tail Rule</h2>
+      <div class="note-box">
+        <div class="note-label">Definition</div>
+        <p>A single force that has the same effect as the combined effect of the forces being added is called the <strong>resultant force</strong>.</p>
+      </div>
+
+      <p>The <strong>head-to-tail rule</strong> is a graphical method for adding force vectors:</p>
+      <ol>
+        <li><strong>Step 1:</strong> Choose a suitable scale (e.g. 2 N = 1 cm).</li>
+        <li><strong>Step 2:</strong> Draw all the force vectors to scale, in their correct directions.</li>
+        <li><strong>Step 3:</strong> Take any vector first. Draw the next vector so that its <strong>tail coincides with the head</strong> of the previous one. Repeat for all remaining vectors.</li>
+        <li><strong>Step 4:</strong> Draw a straight line with an arrowhead from the <strong>tail of the first vector</strong> to the <strong>head of the last vector</strong>. This is the <strong>resultant vector</strong>.</li>
+      </ol>
+
+      <div style="display:flex;justify-content:center;padding:1rem 0;">
+        <svg width="320" height="200" viewBox="0 0 320 200">
+          <!-- F1: horizontal -->
+          <line x1="20" y1="150" x2="140" y2="150" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrB)"/>
+          <text x="65" y="142" font-size="12" fill="#2563eb">F1</text>
+          <!-- F2: from head of F1, diagonal up -->
+          <line x1="140" y1="150" x2="230" y2="80" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrG)"/>
+          <text x="190" y="105" font-size="12" fill="#16a34a">F2</text>
+          <!-- Resultant: tail of F1 to head of F2 -->
+          <line x1="20" y1="150" x2="230" y2="80" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,3" marker-end="url(#arrR)"/>
+          <text x="100" y="105" font-size="12" fill="#dc2626">R (resultant)</text>
+          <defs>
+            <marker id="arrB" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#2563eb"/></marker>
+            <marker id="arrG" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#16a34a"/></marker>
+            <marker id="arrR" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#dc2626"/></marker>
+          </defs>
+        </svg>
+      </div>
+      <p style="text-align:center;font-size:.85rem;color:var(--muted);margin-top:-.5rem;">F2's tail starts at F1's head. The resultant R runs from F1's tail straight to F2's head.</p>
+
+      <h3>Trigonometric Ratios (Needed for Calculations)</h3>
+      <p>For a right-angled triangle with angle θ, hypotenuse, base and perpendicular:</p>
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <p style="text-align:center;">sin θ = Perpendicular / Hypotenuse &nbsp;&nbsp;|&nbsp;&nbsp; cos θ = Base / Hypotenuse &nbsp;&nbsp;|&nbsp;&nbsp; tan θ = Perpendicular / Base</p>
+      </div>
+
+      <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.92rem;margin:.75rem 0;min-width:480px;">
+        <thead><tr style="background:#ede9fe;">
+          <th style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:left;">Ratio</th>
+          <th style="border:1px solid #ddd6fe;padding:.6rem .9rem;">0°</th>
+          <th style="border:1px solid #ddd6fe;padding:.6rem .9rem;">30°</th>
+          <th style="border:1px solid #ddd6fe;padding:.6rem .9rem;">45°</th>
+          <th style="border:1px solid #ddd6fe;padding:.6rem .9rem;">60°</th>
+          <th style="border:1px solid #ddd6fe;padding:.6rem .9rem;">90°</th>
+        </tr></thead>
+        <tbody>
+          <tr><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;">sin θ</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.5</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.707</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.866</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">1</td></tr>
+          <tr style="background:#f9f8ff;"><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;">cos θ</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">1</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.866</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.707</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.5</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0</td></tr>
+          <tr><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;">tan θ</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">0.577</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">1</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">1.732</td><td style="border:1px solid #ddd6fe;padding:.6rem .9rem;text-align:center;">∞</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <!-- Worked Example 1 -->
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Worked Example 1</div>
+        <p><strong>Find the resultant of three forces: 15 N along the x-axis, 10 N making an angle of 30° with the x-axis, and 10 N along the y-axis.</strong></p>
+        <p><strong>Method:</strong> Choose a scale (e.g. 2 N = 1 cm). Draw F₁ = 15 N along the x-axis. From its head, draw F₂ = 10 N at 30° to the x-axis. From that head, draw F₃ = 10 N along the y-axis. Join the tail of F₁ to the head of F₃ with an arrow — this line is the resultant R.</p>
+        <p><strong>Result:</strong> Measuring the length of R and converting using the scale gives its magnitude; measuring the angle it makes with F₁ (using a protractor) gives its direction. (This is the graphical method — Topic 2 shows how to get an exact numerical answer using components.)</p>
+      </div>
+    </div>
+
+    <!-- Self Assessment -->
+    <div class="topic-section">
+      <h2>Self-Assessment Questions</h2>
+      <div class="note-box">
+        <div class="note-label">Check Your Understanding</div>
+        <p><strong>Q1.</strong> What is meant by like and unlike forces?<br>
+        <strong>Q2.</strong> Differentiate like and unlike forces using examples.<br>
+        <strong>Q3.</strong> Define the resultant of a set of forces.<br>
+        <strong>Q4.</strong> Which rule is used to find the resultant of more than two forces?</p>
+      </div>
+    </div>
+
+    <div class="topic-bottom-nav">
+      <a href="index.html" class="tbn-btn">
+        <span class="tbn-label">Back to</span>
+        Chapter Overview
+      </a>
+      <a href="topic2.html" class="tbn-btn next">
+        <span class="tbn-label">Next Topic</span>
+        Resolution of Forces →
+      </a>
+    </div>
+  </main>
+</div>
+
+<footer><div class="footer-inner"><div class="footer-brand">📚 STB Learn</div><div class="footer-bottom">&copy; 2024 STB Learn</div></div></footer>
+<script src="../../../../js/main.js"></script>
+</body>
+</html>

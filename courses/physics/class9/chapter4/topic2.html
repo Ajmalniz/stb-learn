@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resolution of Forces — Chapter 4 — Physics Class 9</title>
+  <link rel="stylesheet" href="../../../../css/styles.css" />
+</head>
+<body class="phys">
+<nav class="navbar"><div class="navbar-inner">
+  <a href="../../../../index.html" class="nav-brand"><div class="brand-icon">📚</div>STB Learn</a>
+  <ul class="nav-links" id="navLinks"><li><a href="../../../../index.html">Home</a></li><li><a href="../index.html">Physics Class 9</a></li></ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</div></nav>
+
+<div class="topic-layout">
+  <aside class="topic-sidebar">
+    <a href="index.html" class="chapter-back-link">← Chapter 4 Overview</a>
+    <div class="topic-sidebar-card">
+      <div class="ts-header">Chapter 4 Topics</div>
+      <a href="topic1.html" class="topic-nav-link"><span class="tnl-num">1</span>Forces on Bodies &amp; Addition</a>
+      <a href="topic2.html" class="topic-nav-link active"><span class="tnl-num">2</span>Resolution of Forces</a>
+      <a href="topic3.html" class="topic-nav-link"><span class="tnl-num">3</span>Torque &amp; Principle of Moments</a>
+      <a href="topic4.html" class="topic-nav-link"><span class="tnl-num">4</span>Centre of Mass &amp; Couple</a>
+      <a href="topic5.html" class="topic-nav-link"><span class="tnl-num">5</span>Equilibrium &amp; Stability</a>
+      <a href="exercises.html" class="topic-nav-link"><span class="tnl-num">✏</span>Solved Exercises</a>
+    </div>
+  </aside>
+
+  <main class="topic-content">
+    <div class="topic-header">
+      <div class="topic-label">Chapter 4 · Topic 2</div>
+      <h1>Resolution of Forces</h1>
+      <p class="topic-intro">Just as two forces can be combined into one resultant, a single force can also be <strong>split</strong> into two perpendicular forces that together have the same effect as the original.</p>
+    </div>
+
+    <!-- 4.3 Resolution of forces -->
+    <div class="topic-section">
+      <h2>4.3 Resolution of Forces</h2>
+      <div class="note-box">
+        <div class="note-label">Definition</div>
+        <p>The process of splitting a vector into two mutually <strong>perpendicular components</strong> is called <strong>resolution of vectors</strong>.</p>
+      </div>
+
+      <p>Suppose a force F is represented by a line segment OA, making an angle θ with the x-axis. If we drop a perpendicular AB onto the x-axis, we get two components: OB = F<sub>x</sub> and BA = F<sub>y</sub>, which are perpendicular to each other and together are equivalent to the original force F.</p>
+
+      <div style="display:flex;justify-content:center;padding:1rem 0;">
+        <svg width="260" height="200" viewBox="0 0 260 200">
+          <!-- axes -->
+          <line x1="20" y1="170" x2="240" y2="170" stroke="#999" stroke-width="1"/>
+          <line x1="20" y1="170" x2="20" y2="20" stroke="#999" stroke-width="1"/>
+          <!-- Fy vertical dashed -->
+          <line x1="180" y1="170" x2="180" y2="60" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="4,3"/>
+          <!-- Fx horizontal dashed -->
+          <line x1="20" y1="170" x2="180" y2="170" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="4,3"/>
+          <!-- F diagonal -->
+          <line x1="20" y1="170" x2="180" y2="60" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrF)"/>
+          <text x="90" y="100" font-size="12" fill="#dc2626">F</text>
+          <text x="85" y="185" font-size="12" fill="#2563eb">Fx (= F cos θ)</text>
+          <text x="186" y="118" font-size="12" fill="#16a34a">Fy (= F sin θ)</text>
+          <text x="35" y="162" font-size="11" fill="#555">θ</text>
+          <defs>
+            <marker id="arrF" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#dc2626"/></marker>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Formulas</div>
+        <p style="text-align:center;font-size:1.1rem;font-weight:700;">F<sub>x</sub> = F cos θ &nbsp;&nbsp;……… (4.2) &nbsp;&nbsp;&nbsp;&nbsp; F<sub>y</sub> = F sin θ &nbsp;&nbsp;……… (4.3)</p>
+      </div>
+
+      <!-- Worked Example 2 -->
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Worked Example 2</div>
+        <p><strong>A man is pushing a wheelbarrow on horizontal ground with a force of 300 N, making an angle of 60° with the ground. Find the horizontal and vertical components of the force.</strong></p>
+        <p><strong>Step 1 — Known:</strong> F = 300 N, θ = 60°, F<sub>x</sub> = ?, F<sub>y</sub> = ?</p>
+        <p><strong>Step 2 — Formula:</strong> F<sub>x</sub> = F cos θ, F<sub>y</sub> = F sin θ</p>
+        <p><strong>Step 3 — Calculate:</strong><br>
+        F<sub>x</sub> = 300 × cos 60° = 300 × 0.5 = <strong>150 N</strong><br>
+        F<sub>y</sub> = 300 × sin 60° = 300 × 0.866 = <strong>259.8 N</strong></p>
+      </div>
+    </div>
+
+    <!-- Composition of forces -->
+    <div class="topic-section">
+      <h2>Composition of Forces</h2>
+      <p>Composition is the <strong>opposite process</strong> of resolution: if the perpendicular components F<sub>x</sub> and F<sub>y</sub> of a force are known, we can determine the original force F from them, using the head-to-tail rule and the Pythagorean theorem.</p>
+
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Formulas</div>
+        <p style="text-align:center;font-size:1.1rem;font-weight:700;">F = √(F<sub>x</sub>² + F<sub>y</sub>²) &nbsp;&nbsp;……… (4.4)</p>
+        <p style="text-align:center;font-size:1.1rem;font-weight:700;">θ = tan⁻¹(F<sub>y</sub> / F<sub>x</sub>) &nbsp;&nbsp;……… (4.5)</p>
+        <p>θ is the angle the resultant force F makes with the x-axis.</p>
+      </div>
+
+      <div class="did-you-know">
+        <div class="dyk-label">Real-Life Connection</div>
+        <p>When you pull a sled by a rope at an angle, only the horizontal component (F cos θ) actually drags the sled forward — the vertical component (F sin θ) just lifts it slightly, wasting some of your effort. This is why it's more efficient to pull closer to horizontal!</p>
+      </div>
+    </div>
+
+    <!-- Self Assessment -->
+    <div class="topic-section">
+      <h2>Self-Assessment Questions</h2>
+      <div class="note-box">
+        <div class="note-label">Check Your Understanding</div>
+        <p><strong>Q5.</strong> What is meant by resolution of forces?<br>
+        <strong>Q6.</strong> How is the direction of a vector obtained from its components?</p>
+      </div>
+    </div>
+
+    <div class="topic-bottom-nav">
+      <a href="topic1.html" class="tbn-btn">
+        <span class="tbn-label">Previous Topic</span>
+        ← Forces on Bodies &amp; Addition
+      </a>
+      <a href="topic3.html" class="tbn-btn next">
+        <span class="tbn-label">Next Topic</span>
+        Torque &amp; Principle of Moments →
+      </a>
+    </div>
+  </main>
+</div>
+
+<footer><div class="footer-inner"><div class="footer-brand">📚 STB Learn</div><div class="footer-bottom">&copy; 2024 STB Learn</div></div></footer>
+<script src="../../../../js/main.js"></script>
+</body>
+</html>

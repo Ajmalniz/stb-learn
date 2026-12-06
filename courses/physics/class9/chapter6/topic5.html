@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbital Motion &amp; Critical Velocity — Chapter 6 — Physics Class 9</title>
+  <link rel="stylesheet" href="../../../../css/styles.css" />
+</head>
+<body class="phys">
+<nav class="navbar"><div class="navbar-inner">
+  <a href="../../../../index.html" class="nav-brand"><div class="brand-icon">📚</div>STB Learn</a>
+  <ul class="nav-links" id="navLinks"><li><a href="../../../../index.html">Home</a></li><li><a href="../index.html">Physics Class 9</a></li></ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</div></nav>
+
+<div class="topic-layout">
+  <aside class="topic-sidebar">
+    <a href="index.html" class="chapter-back-link">← Chapter 6 Overview</a>
+    <div class="topic-sidebar-card">
+      <div class="ts-header">Chapter 6 Topics</div>
+      <a href="topic1.html" class="topic-nav-link"><span class="tnl-num">1</span>Newton's Law of Gravitation</a>
+      <a href="topic2.html" class="topic-nav-link"><span class="tnl-num">2</span>Weight &amp; Gravitational Field</a>
+      <a href="topic3.html" class="topic-nav-link"><span class="tnl-num">3</span>Mass of the Earth</a>
+      <a href="topic4.html" class="topic-nav-link"><span class="tnl-num">4</span>Natural &amp; Artificial Satellites</a>
+      <a href="topic5.html" class="topic-nav-link active"><span class="tnl-num">5</span>Orbital Motion</a>
+      <a href="exercises.html" class="topic-nav-link"><span class="tnl-num">✏</span>Solved Exercises</a>
+    </div>
+  </aside>
+
+  <main class="topic-content">
+    <div class="topic-header">
+      <div class="topic-label">Chapter 6 · Topic 5</div>
+      <h1>Orbital Motion &amp; Critical Velocity</h1>
+      <p class="topic-intro">A satellite can't just be released into space at any speed — if its speed is wrong, it either crashes back to Earth or drifts away. There's one precise speed for each orbital radius.</p>
+    </div>
+
+    <div class="topic-section">
+      <h2>Velocity of a Satellite in Orbit</h2>
+      <p>Let m be the mass of a satellite, M the mass of the Earth, R the radius of the Earth, h the satellite's altitude above the surface, and r = R + h the radius of its orbit. For the satellite to stay in a stable circular orbit, the gravitational force must exactly supply the required centripetal force:</p>
+
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <p style="text-align:center;font-weight:700;">Centripetal force = Gravitational force</p>
+        <p style="text-align:center;">mv² / r = GmM / r²</p>
+      </div>
+
+      <p>The mass m of the satellite cancels out, and solving for v:</p>
+
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Orbital Velocity Formula</div>
+        <p style="text-align:center;font-size:1.2rem;font-weight:700;">v = √(GM / (R + h)) &nbsp;&nbsp;……… (6.6)</p>
+        <p>Notice that the satellite's mass has completely cancelled out — so <strong>every satellite in the same orbit moves at the same speed</strong>, whether it's very light or very heavy.</p>
+      </div>
+
+      <h3>Time Period of a Satellite</h3>
+      <p>The time for one complete revolution is the <strong>time period, T</strong>. Since v = 2πr/T, substituting the orbital velocity formula and rearranging gives:</p>
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <p style="text-align:center;font-size:1.2rem;font-weight:700;">T = 2π √(r³ / GM) &nbsp;&nbsp;……… (6.7)</p>
+      </div>
+
+      <!-- Worked Example 4 -->
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Worked Example 4</div>
+        <p><strong>Calculate the speed of a satellite that orbits the Earth at an altitude of 1000 km above Earth's surface.</strong></p>
+        <p><strong>Step 1 — Known:</strong> M<sub>Earth</sub> = 6.0 × 10²⁴ kg, R<sub>Earth</sub> = 6.38 × 10⁶ m, h = 1000 km = 1 × 10⁶ m, G = 6.673 × 10⁻¹¹ Nm²kg⁻², v = ?</p>
+        <p><strong>Step 2 — Formula:</strong> v = √(GM / (R + h))</p>
+        <p><strong>Step 3 — Calculate:</strong><br>
+        R + h = 6.38 × 10⁶ + 1 × 10⁶ = 7.38 × 10⁶ m<br>
+        v = √[(6.673 × 10⁻¹¹ × 6.0 × 10²⁴) / (7.38 × 10⁶)] = <strong>7.36 × 10³ ms⁻¹</strong></p>
+      </div>
+    </div>
+
+    <div class="topic-section">
+      <h2>Critical Velocity</h2>
+      <p>The gravitational pull of the Earth on a satellite provides the centripetal force needed for orbital motion. If the satellite orbits <strong>very close to the Earth's surface</strong> (h ≪ R), then R + h ≈ R, and g<sub>h</sub> ≈ g (surface gravity). The orbital velocity formula simplifies to a special case called the <strong>critical velocity</strong>.</p>
+
+      <div class="note-box">
+        <div class="note-label">Definition</div>
+        <p><strong>Critical velocity (v<sub>c</sub>)</strong> is the constant horizontal velocity required to put a satellite into a stable circular orbit around the Earth — also known as the <strong>orbital speed</strong>.</p>
+      </div>
+
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Formula</div>
+        <p style="text-align:center;font-size:1.2rem;font-weight:700;">v<sub>c</sub> = √(gR) &nbsp;&nbsp;……… (6.9)</p>
+        <p>Using g = 10 ms⁻² and R = 6.38 × 10⁶ m:</p>
+        <p style="text-align:center;">v<sub>c</sub> = √(10 × 6.38 × 10⁶) = √(6.38 × 10⁷) ≈ 7.99 × 10³ ms⁻¹ ≈ <strong>8.0 kms⁻¹</strong></p>
+      </div>
+
+      <div class="did-you-know">
+        <div class="dyk-label">Key Insight</div>
+        <p>As a satellite's orbit gets closer to the Earth, the gravitational pull on it gets <strong>stronger</strong> — so satellites in lower orbits must travel <strong>faster</strong> to avoid falling back, compared to satellites in higher, farther orbits.</p>
+      </div>
+    </div>
+
+    <!-- Self Assessment -->
+    <div class="topic-section">
+      <h2>Self-Assessment Questions</h2>
+      <div class="note-box">
+        <div class="note-label">Check Your Understanding</div>
+        <p>Review the formulas above and make sure you can derive the orbital velocity from first principles (equating centripetal and gravitational force) — this is a common exam question (see the Solved Exercises).</p>
+      </div>
+    </div>
+
+    <div class="topic-bottom-nav">
+      <a href="topic4.html" class="tbn-btn">
+        <span class="tbn-label">Previous Topic</span>
+        ← Natural &amp; Artificial Satellites
+      </a>
+      <a href="exercises.html" class="tbn-btn next">
+        <span class="tbn-label">Next</span>
+        Solved Exercises →
+      </a>
+    </div>
+  </main>
+</div>
+
+<footer><div class="footer-inner"><div class="footer-brand">📚 STB Learn</div><div class="footer-bottom">&copy; 2024 STB Learn</div></div></footer>
+<script src="../../../../js/main.js"></script>
+</body>
+</html>

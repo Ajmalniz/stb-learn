@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Torque &amp; Principle of Moments — Chapter 4 — Physics Class 9</title>
+  <link rel="stylesheet" href="../../../../css/styles.css" />
+</head>
+<body class="phys">
+<nav class="navbar"><div class="navbar-inner">
+  <a href="../../../../index.html" class="nav-brand"><div class="brand-icon">📚</div>STB Learn</a>
+  <ul class="nav-links" id="navLinks"><li><a href="../../../../index.html">Home</a></li><li><a href="../index.html">Physics Class 9</a></li></ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</div></nav>
+
+<div class="topic-layout">
+  <aside class="topic-sidebar">
+    <a href="index.html" class="chapter-back-link">← Chapter 4 Overview</a>
+    <div class="topic-sidebar-card">
+      <div class="ts-header">Chapter 4 Topics</div>
+      <a href="topic1.html" class="topic-nav-link"><span class="tnl-num">1</span>Forces on Bodies &amp; Addition</a>
+      <a href="topic2.html" class="topic-nav-link"><span class="tnl-num">2</span>Resolution of Forces</a>
+      <a href="topic3.html" class="topic-nav-link active"><span class="tnl-num">3</span>Torque &amp; Principle of Moments</a>
+      <a href="topic4.html" class="topic-nav-link"><span class="tnl-num">4</span>Centre of Mass &amp; Couple</a>
+      <a href="topic5.html" class="topic-nav-link"><span class="tnl-num">5</span>Equilibrium &amp; Stability</a>
+      <a href="exercises.html" class="topic-nav-link"><span class="tnl-num">✏</span>Solved Exercises</a>
+    </div>
+  </aside>
+
+  <main class="topic-content">
+    <div class="topic-header">
+      <div class="topic-label">Chapter 4 · Topic 3</div>
+      <h1>Torque &amp; Principle of Moments</h1>
+      <p class="topic-intro">A door handle is fixed at the outer edge of the door, far from the hinge — not next to it. Why? And why is it easier to loosen a nut with a <em>long</em> spanner than a short one? The answer is <strong>torque</strong>.</p>
+    </div>
+
+    <!-- 4.4 Torque -->
+    <div class="topic-section">
+      <h2>4.4 Torque or Moment of Force</h2>
+      <div class="note-box">
+        <div class="note-label">Definition</div>
+        <p>The <strong>turning effect of a force</strong> is called the <strong>moment of force</strong> or <strong>torque</strong> (τ).</p>
+      </div>
+
+      <p>A larger force would be needed to open a door if its handle were fixed near the hinge, close to the inner edge — that's why handles are fixed at the outer edge, as far from the hinge (pivot) as possible. Similarly, it is easier to loosen a nut with a long spanner than a short one, because a longer handle increases the <strong>moment arm</strong> while using the same force.</p>
+
+      <div style="display:flex;justify-content:center;padding:1rem 0;">
+        <svg width="280" height="150" viewBox="0 0 280 150">
+          <circle cx="40" cy="110" r="6" fill="#5b21b6"/>
+          <text x="25" y="135" font-size="11" fill="#5b21b6">Pivot</text>
+          <line x1="40" y1="110" x2="240" y2="110" stroke="#444" stroke-width="4"/>
+          <line x1="240" y1="110" x2="240" y2="50" stroke="#dc2626" stroke-width="3" marker-end="url(#arrT)"/>
+          <text x="200" y="40" font-size="12" fill="#dc2626">Force (F)</text>
+          <line x1="40" y1="125" x2="240" y2="125" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3,3"/>
+          <text x="110" y="142" font-size="12" fill="#2563eb">Perpendicular distance (d)</text>
+          <defs>
+            <marker id="arrT" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#dc2626"/></marker>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Formula</div>
+        <p style="text-align:center;font-size:1.2rem;font-weight:700;">Moment of force (τ) = Force × Perpendicular distance from pivot = F × d &nbsp;&nbsp;……… (4.6)</p>
+      </div>
+
+      <p>Torque depends on:</p>
+      <ul>
+        <li>the <strong>magnitude of the force</strong></li>
+        <li>the <strong>perpendicular distance</strong> of the point of application of the force from the pivot or fulcrum</li>
+      </ul>
+
+      <p>The SI unit of torque is the <strong>newton-metre (Nm)</strong>. Moments are described as <strong>clockwise</strong> or <strong>anticlockwise</strong> depending on the direction they tend to turn the body.</p>
+
+      <!-- Worked Example 3 -->
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Worked Example 3</div>
+        <p><strong>A car driver tightens the nut of a wheel using a 20 cm long spanner by exerting a force of 300 N. Find the torque.</strong></p>
+        <p><strong>Step 1 — Known:</strong> F = 300 N, L = 20 cm = 0.20 m, τ = ?</p>
+        <p><strong>Step 2 — Formula:</strong> τ = F × L</p>
+        <p><strong>Step 3 — Calculate:</strong> τ = 300 × 0.20 = <strong>60 Nm</strong></p>
+      </div>
+
+      <div class="did-you-know">
+        <div class="dyk-label">Real-Life Connection</div>
+        <p>This is exactly why mechanics sometimes slip a length of pipe over a spanner handle — it increases the moment arm d, so the same hand-force produces much more torque to loosen a stuck nut.</p>
+      </div>
+    </div>
+
+    <!-- 4.5 Principle of moments -->
+    <div class="topic-section">
+      <h2>4.5 Principle of Moments</h2>
+      <p>Two children, Fatima and Faheem, play on a see-saw, sitting on opposite sides of the pivot. When Fatima's clockwise turning effect exactly equals Faheem's anticlockwise turning effect, the see-saw balances and does not swing.</p>
+
+      <div class="note-box">
+        <div class="note-label">Principle of Moments</div>
+        <p>"The sum of the clockwise moments about a point is equal to the sum of the anticlockwise moments about that same point."</p>
+      </div>
+
+      <!-- Worked Example 4 -->
+      <div class="note-box" style="border-left:4px solid var(--phys);">
+        <div class="note-label">Worked Example 4</div>
+        <p><strong>A metre rod is supported at its mid-point O. A block of weight 20 N is suspended at point A, 30 cm from O. Find the weight of a block that balances it at point B, 20 cm from O (on the other side).</strong></p>
+        <p><strong>Step 1 — Known:</strong> W₁ = 20 N, OA = 30 cm = 0.30 m, OB = 20 cm = 0.20 m, W₂ = ?</p>
+        <p><strong>Step 2 — Formula:</strong> Clockwise moment = Anticlockwise moment &nbsp;⟹&nbsp; W₁ × OA = W₂ × OB</p>
+        <p><strong>Step 3 — Calculate:</strong> W₂ = (W₁ × OA) / OB = (20 × 0.30) / 0.20 = 6 / 0.20 = <strong>30 N</strong></p>
+      </div>
+    </div>
+
+    <!-- Self Assessment -->
+    <div class="topic-section">
+      <h2>Self-Assessment Questions</h2>
+      <div class="note-box">
+        <div class="note-label">Check Your Understanding</div>
+        <p><strong>Q7.</strong> List the factors on which the moment of a force depends.<br>
+        <strong>Q8.</strong> What will be the moment of force when a 500 N force is applied on a 40 cm long spanner to tighten a nut?<br>
+        <strong>Q9.</strong> How is a see-saw balanced?<br>
+        <strong>Q10.</strong> Give three examples in which the principle of moments is observed.</p>
+      </div>
+    </div>
+
+    <div class="topic-bottom-nav">
+      <a href="topic2.html" class="tbn-btn">
+        <span class="tbn-label">Previous Topic</span>
+        ← Resolution of Forces
+      </a>
+      <a href="topic4.html" class="tbn-btn next">
+        <span class="tbn-label">Next Topic</span>
+        Centre of Mass &amp; Couple →
+      </a>
+    </div>
+  </main>
+</div>
+
+<footer><div class="footer-inner"><div class="footer-brand">📚 STB Learn</div><div class="footer-bottom">&copy; 2024 STB Learn</div></div></footer>
+<script src="../../../../js/main.js"></script>
+</body>
+</html>
